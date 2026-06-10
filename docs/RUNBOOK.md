@@ -15,7 +15,7 @@
 
 ---
 
-# STEP 2 — TRIAGE
+# STEP 2 —  TRIAGE
 
 1. Check Error Rate.
 
